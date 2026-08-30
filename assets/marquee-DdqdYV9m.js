@@ -1,0 +1,1 @@
+import{l as e}from"./link-B8GAROH7.js";var t=e();function n({children:e,speed:n=28}){return(0,t.jsx)(`div`,{className:`marquee`,children:(0,t.jsxs)(`div`,{className:`marquee__track`,style:{animationDuration:`${n}s`},children:[(0,t.jsx)(`div`,{className:`marquee__group`,children:e}),(0,t.jsx)(`div`,{className:`marquee__group`,"aria-hidden":`true`,children:e})]})})}export{n as t};
